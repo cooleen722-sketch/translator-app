@@ -1,0 +1,13 @@
+{
+  "name": "local-translator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "check:api": "node --check api\\translate.js",
+    "start:lan": "powershell -ExecutionPolicy Bypass -File tools\\start-translator.ps1 -Lan",
+    "package": "powershell -ExecutionPolicy Bypass -File tools\\make-package.ps1",
+    "package:portable": "powershell -ExecutionPolicy Bypass -File tools\\build-portable.ps1"
+  }
+}
